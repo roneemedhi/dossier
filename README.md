@@ -23,6 +23,14 @@ It's for one person on a small server: one password, your data in your own Postg
 
 **Get started:** [run it on your computer](#run-it-on-your-computer) in a few minutes, or [self-host it](#self-hosting) on a server. The [installation guide](https://github.com/AienTech/dossier/wiki) covers every way: Docker with or without Compose, Node.js, a plain Ubuntu server, CapRover, Coolify and Dokploy.
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow upstream work on a self-hosted job search app for tailored resumes and cover letters. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream homepage: [https://dossier.aien.me](https://dossier.aien.me)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream AGPL-3.0 licence, see [LICENSE](LICENSE)
+
 ## Demo
 
 ![Dossier in use: the dashboard, dragging a card on the board, a new application from a pasted posting, refining the tailored resume in the chat, the cover letter, and switching resume themes](.github/images/demo.gif)
